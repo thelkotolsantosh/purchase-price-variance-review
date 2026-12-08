@@ -1,0 +1,5 @@
+invoice_line,po_line,quantity,unit_minor
+INV-1/1,PO-10/1,4,5250
+INV-1/2,PO-10/2,10,1500
+INV-2/1,PO-10/1,2,4900
+INV-3/1,PO-99/1,1,3000
